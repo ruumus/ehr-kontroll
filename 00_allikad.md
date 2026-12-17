@@ -55,6 +55,9 @@ Kontrollija täidab veeru „Mul olemas" enne ülevaatust (oma koopias, mitte re
 | EVS 812-6 | EVS 812-6 „Ehitiste tuleohutus. Osa 6: Tuletõrje veevarustus" | Veevõtukoht ja kaugus | 04.1, 04.5 | ☐ |
 | EVS-EN 1990…1997 | Eurokoodeksid koos rahvuslike lisadega | Konstruktsioonid, koormused | 04.3 | ☐ |
 | EVS-EN 17037 | „Päevavalgus hoonetes" | Päevavalgus eluruumides | 04.2 | ☐ |
+| EVS-EN ISO 9972 | „Hoonete soojusisolatsioon. Õhupidavuse määramine. Ventilaatori survetest" | Õhulekkearvu mõõtmine (M58 § 9 lg 3); vajalik kasutusloa etapis, ehitusloa etapis kasutatakse baasväärtust | 04.6 | ☐ |
+| EVS-EN 12464-1 | „Valgustus. Töökohtade valgustus. Osa 1: Siseruumides töökohad" | Valgustus (M58 § 6 lg 4); elamus kasutatakse M58 tabelit 1, vaja ainult mitteelamul | 04.6 | ☐ |
+| EVS-EN 16798-1 | „Hoonete energiatõhusus. Hoonete ventilatsioon. Osa 1" | Sisekliima lähteandmed; määrus seda ei nimeta, aga seletuskiri võib sellele viidata | 04.6 | ☐ |
 
 Seletuskiri võib viidata ka teistele standarditele (M97 § 4 lg 4). Lisa iga sellise standardi rida oma ülevaatuse märkmetesse ja kontrolli punkt AL-04.
 
