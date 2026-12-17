@@ -17,3 +17,7 @@ Tühi = kõik sätted. Muidu paragrahvide vahemikud, nt `7-25,35-46`. Ulatust ki
 ## Mida tööriist ei loe
 
 Määruste lisad (tabelid, vormid, leppemärgid) on Riigi Teatajas eraldi failid. Nende vastu kontrollitakse juhendi punktide kaudu (nt M34 lisa 1 leppemärgid: 05.1 AS-21…25).
+
+## Lisad (tabelid)
+
+Kui `ulatus` sisaldab `L1`, loetakse akti lisa 1 (PDF Riigi Teatajast, kohalik koopia `maarused/<lühend>_lisa1_<redaktsioon>.pdf`). Iga tabeli rida on üks säte, tunnus `<lühend>-L1.<rühm>.<rida>`. Selleks on vaja `pip install pdfplumber`. Uue redaktsiooni korral laetakse PDF uuesti ja muutunud read tulevad `kontroll.py muutunud` kaudu.

@@ -1,5 +1,5 @@
 lyhend;rt_id;pealkiri;ulatus;markus
-EhS;105032015001;Ehitusseadustik;1-46,58-78;Kaasatud: üldsätted ja mõisted, põhimõtted ja põhinõuded, PT, ehitusteatis ja -luba, ehitisregister, energiatõhusus, kaitsevööndid. Välja jäetud: kasutusteatis ja -luba (§ 47–57), eriehitised (§ 79–129), järelevalve ja vastutus (§ 130–142). Lisa 1 on eraldi tabel, vt 01.1
+EhS;105032015001;Ehitusseadustik;1-46,58-78,L1;Kaasatud: üldsätted ja mõisted, põhimõtted ja põhinõuded, PT, ehitusteatis ja -luba, ehitisregister, energiatõhusus, kaitsevööndid. Välja jäetud: kasutusteatis ja -luba (§ 47–57), eriehitised (§ 79–129), järelevalve ja vastutus (§ 130–142). Lisa 1 (ehitusteatise, ehitusprojekti ja ehitusloa kohustuslikkuse tabel) loetakse PDF-ist: iga tabeli rida on säte (EhS-L1.rühm.rida). Lisa 2 (kasutusteatis) välja jäetud
 M97;118072015007;Nõuded ehitusprojektile;;Kõik sätted
 M57;110062015008;Ehitise tehniliste andmete loetelu ja arvestamise alused;;Kõik sätted
 M51;105062015001;Ehitise kasutamise otstarvete loetelu;;Koodid on määruse lisas
@@ -12,3 +12,4 @@ M63;113122018014;Hoone energiatõhususe miinimumnõuded;1-19;Kõik sätted peale
 M58;105072023291;Hoone energiatõhususe arvutamise metoodika;1-9,29-30;Kaasatud: terminid, energiaarvutuse põhimõtted ja lähteandmed (kliima, sisekliima, kasutusajad, soe vesi, ahi ja kamin, õhuleke), tarkvara, tulemuste esitamine. Välja jäetud: arvutusvalemid (§ 10–28), mida kontrollib energiaarvutuse koostaja. Laienda, kui kontrollid ka energiaarvutust
 M36;106052015002;Nõuded energiamärgise andmisele ja energiamärgisele;;Kõik sätted
 KeM71;127052020002;Välisõhus leviva müra normtasemed ja mürataseme mõõtmise, määramise ja hindamise meetodid;1-7;Kaasatud: kohaldamisala, terminid, normtasemed, hindamine. Välja jäetud: mõõtmise seadmed ja meetodid (§ 8–12)
+TLV-m1;428052026021;Tee liiklusväliseks otstarbeks kasutamise ja sulgemise kord (Tartu LV 03.01.2023 määrus nr 1);1-11;Tartu nõue. Kaasatud: üldsätted, sulgemise ja kaevetööde nõuded (§ 10 tee sulgemine ja kaevetööd, § 11 puittaimede kaitse ja sõidukite rehvide puhtus). Välja jäetud: järelevalve ja jõustumine (§ 12–14)

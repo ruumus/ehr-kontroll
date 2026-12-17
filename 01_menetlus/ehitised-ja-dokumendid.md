@@ -30,4 +30,4 @@ Võta asendiplaanilt ja seletuskirjast **kõik**, mida rajatakse, lammutatakse v
 | ME-05 | Lammutatava hoone menetlus on lõpetatud ja viide on seletuskirjas (töö nr, EHR kood) | Seletuskiri | M97 § 8 lg 4 |
 | ME-06 | Ehitis, mida ei rajata (nt olemasolev säilib), on asendiplaanil ja seletuskirjas tähistatud olemasolevana | Asendiplaan | M97 § 2 lg 1, § 15 lg 1 |
 
-> Kontrolli EhS lisa 1 rea sõnastust alati otse Riigi Teatajast, mitte mälu ega varasema nõuande järgi.
+> Kontrolli EhS lisa 1 rea sõnastust alati otse Riigi Teatajast, mitte mälu ega varasema nõuande järgi. Tööriist laeb lisa 1 PDF-i ja jagab tabeli ridadeks: `EhS-L1.<rühm>.<rida>` (nt `EhS-L1.16.5` piirdeaed või värav). Iga ehitise rida märgi auditis eraldi.

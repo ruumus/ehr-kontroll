@@ -114,8 +114,7 @@ def muutunud_satted(kaust):
     tulem = {}
     for p, (lyh, viide, tekst) in s.items():
         if p not in vana:
-            if any(v["akt"] == lyh for v in vana.values()):
-                tulem[p] = "uus säte"
+            tulem[p] = "uus säte" if any(v["akt"] == lyh for v in vana.values()) else "uus akt loetelus"
         elif vana[p]["tekst"] != tekst:
             tulem[p] = f"säte muutunud (RT {vana[p]['redaktsioon']} -> uuem)"
     return tulem

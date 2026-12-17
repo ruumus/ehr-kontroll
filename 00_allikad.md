@@ -64,7 +64,7 @@ Seletuskiri võib viidata ka teistele standarditele (M97 § 4 lg 4). Lisa iga se
 |---|---|---|---|
 | TLV-kord | „Ehitusprojektide läbivaatamise kord Tartu Linnavalitsuses", kinnitatud 22.04.2025, protokoll nr 31 ([PDF](https://tartu.ee/sites/default/files/uploads/Arhitektuur_ja_ehitus/Ehitusprojektide_l%C3%A4bivaatamise_kord_2025.pdf)) | Linna enda kontrollnimekiri | 01.4 |
 | ÜP | Tartu linna üldplaneering 2040+ | Arhitektuuriasum; p 3.1.2 piirded; p 16.3 sademevesi | 02.2 |
-| TLV-m1 | Tartu LV 03.01.2023 määrus nr 1 „Tee liiklusväliseks otstarbeks kasutamise ja sulgemise kord" | § 10 tänava puhtus ehituse ajal | 04.7 |
+| TLV-m1 | Tartu LV 03.01.2023 määrus nr 1 „Tee liiklusväliseks otstarbeks kasutamise ja sulgemise kord" (kehtiv terviktekst 01.06.2026, RT 428052026021) | § 11 lg 4 sõidukite rehvide puhtus; § 10 sulgemine ja kaevetööd; § 11 puittaimede kaitse (sätted loetelus kui TLV-m1) | 04.7 |
 | JHE | Tartu linna jäätmehoolduseeskiri | Jäätmekäitlus | 04.7 |
 
 ## 4. Objekti tasand

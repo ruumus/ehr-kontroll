@@ -7,6 +7,11 @@ uuem redaktsioon, ja vajadusel laaditakse see alla.
 
 Sätte tunnus: <lühend>-<§>[.<lg>[.<p>]], nt M97-7.1.4 = M97 § 7 lg 1 p 4.
 Ülaindeks märgitakse tähega: § 12¹ -> 12a, p 1² -> 1b.
+
+Veerus "ulatus" tähendab L1 akti lisa 1 (PDF-tabel): see laaditakse samuti alla ja iga tabeli
+rida on üks säte, tunnus <lühend>-L1.<rühm>.<rida>, nt EhS-L1.2.3. Lisade lugemiseks on vaja
+paketti pdfplumber (pip install pdfplumber); ilma selleta lisasid vahele ei jäeta, vaid
+tekib viga.
 """
 import csv
 import json
@@ -141,15 +146,98 @@ def _tekst(el):
     return re.sub(r"\s+", " ", "".join(osad)).strip()
 
 
+def _lisa_nrid(ulatus):
+    return [t.strip()[1:] for t in ulatus.split(",") if t.strip().upper().startswith("L")]
+
+
 def _ulatuses(nr, ulatus):
     if not ulatus.strip():
         return True
     n = int(re.match(r"\d+", nr).group())
     for osa in ulatus.split(","):
-        a, _, b = osa.strip().partition("-")
+        osa = osa.strip()
+        if not osa or osa.upper().startswith("L"):
+            continue
+        a, _, b = osa.partition("-")
         if int(a) <= n <= int(b or a):
             return True
     return False
+
+
+TOIMINGUD5 = ["Püstitamine, rajamine või paigaldamine", "Ümberehitamine", "Laiendamine",
+              "Üksiku osa asendamine samaväärsega", "Lammutamine"]
+TOIMINGUD6 = ["Püstitamine või rajamine", "Ümberehitamine ainult tehnosüsteemi osas",
+              "Ümberehitamine või laiendamine kuni 33%", "Laiendamine üle 33%",
+              "Üksiku osa asendamine samaväärsega", "Lammutamine"]
+VAARTUS = re.compile(r"^(Ehitusluba|Ehitusteatis(?: ja\s+ehitusprojekt)?|Puudub)$")
+
+
+def lisa_pdf(lyh, nr):
+    """Tagab akti lisa PDF-i kohaliku koopia kehtiva redaktsiooni jaoks. Tagastab tee."""
+    m = meta(lyh)
+    kid = m["kehtiv_id"]
+    f = KAUST / f"{lyh}_lisa{nr}_{kid}.pdf"
+    if f.exists():
+        return f
+    juur = ET.parse(_xml_fail(lyh)).getroot()
+    viited = juur.findall(f".//{NS}lisaViide")
+    try:
+        fail = viited[int(nr) - 1].find(f".//{NS}fail").get("failNimi")
+    except (IndexError, AttributeError):
+        raise SystemExit(f"VIGA: {lyh} lisa {nr} PDF-i ei leitud akti XML-ist")
+    url = f"https://www.riigiteataja.ee/aktilisa/{kid[0:4]}/{kid[4:8]}/{kid[8:12]}/{fail}"
+    for vana in KAUST.glob(f"{lyh}_lisa{nr}_*.pdf"):
+        vana.unlink()
+    f.write_bytes(_get(url))
+    return f
+
+
+def lisa_satted(akt, nr):
+    """Lisa tabeli read sätetena: [(tunnus, viide, tekst)]."""
+    try:
+        import pdfplumber
+    except ImportError:
+        raise SystemExit("VIGA: lisade lugemiseks on vaja paketti pdfplumber (pip install pdfplumber)")
+    lyh = akt["lyhend"]
+    tulem, rühm, rühma_nr, rea_nr, viimane = [], "", 0, 0, None
+
+    def lopeta():
+        nonlocal viimane
+        if viimane:
+            silt, vaartused = viimane
+            tek = "; ".join(f"{t}: {v}" for t, v in zip(vaartused[2], vaartused[1]))
+            tunnus = f"{lyh}-L{nr}.{rühma_nr}.{rea_nr}"
+            tulem.append((tunnus, f"lisa {nr}, {rühm}", f"{rühm} / {silt}: {tek}"))
+        viimane = None
+
+    with pdfplumber.open(lisa_pdf(lyh, nr)) as pdf:
+        for leht in pdf.pages:
+            for tabel in leht.extract_tables():
+                if not tabel or len(tabel[0]) < 5:
+                    continue
+                for rida in tabel:
+                    lahtrid = [re.sub(r"\s+", " ", (c or "")).strip() for c in rida]
+                    vaartused = [c for c in lahtrid if VAARTUS.match(c)]
+                    silt = next((c for c in lahtrid[:2] if c), "")
+                    if silt in ("Tegevus", "Hoone", "Rajatis") or not silt:
+                        continue
+                    if VAARTUS.match(silt):
+                        continue
+                    if vaartused:
+                        lopeta()
+                        rea_nr += 1
+                        toimingud = TOIMINGUD6 if len(vaartused) == 6 else TOIMINGUD5
+                        viimane = (silt, (None, vaartused, toimingud))
+                    elif any(lahtrid[2:]):  # tabeli päiserida (lehe alguses kordub)
+                        continue
+                    elif silt[0].islower() or silt[0] in "(0123456789":
+                        if viimane:  # mitmerealise sildi jätk
+                            viimane = (viimane[0] + " " + silt, viimane[1])
+                    else:  # rühma pealkiri
+                        lopeta()
+                        rühm, rühma_nr, rea_nr = silt, rühma_nr + 1, 0
+        lopeta()
+    return tulem
 
 
 def _kehtetu(t):
@@ -194,7 +282,10 @@ def satted(akt):
             yhend[tunnus] = (viide, yhend[tunnus][1] + " " + tekst)
         else:
             yhend[tunnus] = (viide, tekst)
-    return [(t, v, x) for t, (v, x) in yhend.items()]
+    tulem2 = [(t, v, x) for t, (v, x) in yhend.items()]
+    for nr in _lisa_nrid(akt.get("ulatus", "")):
+        tulem2 += lisa_satted(akt, nr)
+    return tulem2
 
 
 def koik_satted(sund=False, valja=sys.stderr):
