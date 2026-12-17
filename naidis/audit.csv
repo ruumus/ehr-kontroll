@@ -3,8 +3,8 @@ kuupaev;ulevaataja;projekti_versioon;punkt;seis;toend;markus;allikas
 2026-01-10;Ees Perenimi;v01;AS-03;✓;Asendiplaan, ±0,00 absoluutkõrgus märgitud;;ülevaatus
 2026-01-10;Ees Perenimi;v01;VA-01;✗;;Vaadetel kõrgusmärgid puudu;ülevaatus
 2026-01-10;Ees Perenimi;v01;TU-03;–;;Tuleohutuskuja nõue täidetud kaugusega, vt AS-05;ülevaatus
-2026-02-20;Linn;v01;M57-12.1;✗;;Soojusallikas puudub EHR tehnilistest andmetest;LV-ehitisregister-1
+2026-02-20;Linn;v01;M57-12.1.4;✗;;Soojusallikas puudub EHR tehnilistest andmetest;LV-ehitisregister-1
 2026-02-20;Linn;v01;KU-01;✗;;Põrandaava ohutuslahendus puudub;LV-arhitektuur-1
 2026-02-25;Ees Perenimi;v02;VA-01;✓;Vaated: maapind, ±0,00, räästas, hari;;ülevaatus
-2026-02-25;Ees Perenimi;v02;M57-12.1;✓;EHR eelvaade: soojusallikas lisatud;;LV-ehitisregister-1
+2026-02-25;Ees Perenimi;v02;M57-12.1.4;✓;EHR eelvaade: soojusallikas lisatud;;LV-ehitisregister-1
 2026-02-25;Ees Perenimi;v02;KU-01;✓;Plaan ja seletuskiri: luuk ja käsipuu;;LV-arhitektuur-1

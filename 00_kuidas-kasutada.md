@@ -43,12 +43,17 @@ Näide: [`naidis/audit.csv`](naidis/audit.csv) näitab, kuidas linna märkused l
 
 ## Töövoog ühe projekti jaoks
 
-1. Loo projekti kaust ja logi: `python tools/kontroll.py uus <projekti_kaust>/ylevaatus v02 "Ees Perenimi"`
+1. Loo projekti kaust ja logi: `python tools/kontroll.py uus <projekti_kaust>/ylevaatus v02 "Ees Perenimi"`. See laadib vajadusel määruste kehtivad redaktsioonid ja lisab rea iga juhendi punkti **ja iga kohalduva määruse sätte** kohta. Sätete tekst on failis `satted.csv`.
 2. Käi kaustad 01 → 08 järjest läbi. Täida iga rea veerud `seis`, `toend`, `markus` (Excelis või tekstiredaktoris; ära muuda vanu ridu).
-3. Vaata lahtised punktid: `python tools/kontroll.py ava <projekti_kaust>/ylevaatus`
-4. Paranda projekt, lisa parandatud punktidele uus rida seisuga `✓` ja tõendiga.
-5. Salvesta logi projekti kausta (kui projekti kaust on eraldi privaatne git-repo, commit seal).
-6. Pärast linna tagasisidet: lisa märkused logisse `✗` ridadena. Kui märkust ei katnud ükski juhendi punkt, leia säte, millele linn tugines, ja kontrolli kogu see akt punkthaaval juhendi vastu üle. Lisa juhendisse puuduvad sätted (ilma objekti andmeteta), mitte ühe vea kirjeldust.
+3. Määruse sätte read (`M97-7.1.4` jne) täida sama moodi: `✓` + tõend, `✗`, `?` või `–` + põhjendus, kui säte ei kohaldu.
+4. Vaata lahtised punktid: `python tools/kontroll.py ava <projekti_kaust>/ylevaatus`
+5. Paranda projekt, lisa parandatud punktidele uus rida seisuga `✓` ja tõendiga.
+6. Salvesta logi projekti kausta (kui projekti kaust on eraldi privaatne git-repo, commit seal).
+7. Pärast linna tagasisidet: lisa märkused logisse `✗` ridadena. Kui märkust ei katnud ükski juhendi punkt, leia säte, millele linn tugines, ja kontrolli kogu see akt punkthaaval juhendi vastu üle. Lisa juhendisse puuduvad sätted (ilma objekti andmeteta), mitte ühe vea kirjeldust.
+
+## Kui määrus muutub
+
+Kui määruse koopia on üle 30 päeva vana, kontrollib tööriist Riigi Teatajast uuemat redaktsiooni. Kui sätte tekst erineb sellest, mille vastu projekti kontrolliti, näitab `seis` seda punkti märgiga `↻` (lahtine). Käsk `python tools/kontroll.py muutunud <projekti_kaust>/ylevaatus <versioon> "<nimi>"` lisab logisse read ainult muutunud ja uute sätete kohta.
 
 ## Tabelite veerud
 

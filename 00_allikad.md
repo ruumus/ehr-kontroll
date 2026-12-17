@@ -10,11 +10,14 @@ Kontrollpunktide veerus **Alus** viidatakse allpool toodud lühenditele. **Iga k
 
 ## Kuidas kasutada
 
+- **Määruste sätete vastu kontrollitakse otse Riigi Teataja tekstist.** Kohalduvate aktide loetelu on failis [`maarused/loetelu.csv`](maarused/loetelu.csv). Tööriist laadib iga akti kehtiva redaktsiooni kohalikuks koopiaks, uuendab seda, kui koopia on üle 30 päeva vana, ja lisab auditisse rea **iga sätte** kohta (vt [`maarused/README.md`](maarused/README.md)). Juhendis endas määruste teksti ei hoita.
 - Riigi Teataja lingid on kujul `…/akt/<id>?leiaKehtiv`: link avab akti **kehtiva** redaktsiooni. Kontrolli redaktsiooni kuupäev enne ülevaatust ja kirjuta see auditilogisse (AL-01).
 - Standardid on tasulised ja litsentseeritud, seega neid repos ei ole. **Kontrollija peab ise omama iga standardit, mille vastu ta kontrollib** (AL-04). Hoia oma koopiaid kaustas [`evs/`](evs/README.md): selle sisu gitti ei lähe.
 - Kui standard kontrollijal puudub, märgi sellele tuginev punkt `?` ja kirjuta märkusesse „standard puudub kontrollijal". Standardi nõuet ei kontrollita mälu ega teisese allika järgi.
 
 ## 1. Riiklikud õigusaktid
+
+Auditis sätete kaupa (loetelu.csv): EhS (osaliselt), M97, M57, M51, M67, M69 (osaliselt), M34 (osaliselt), M85, SM17, M63, M58 (osaliselt), M36 (osaliselt), KeM71 (osaliselt). Ulatus ja põhjendus on loetelus.
 
 | Lühend | Akt | Riigi Teataja | Mida sealt kontrollida | Kus juhendis |
 |---|---|---|---|---|
@@ -30,7 +33,7 @@ Kontrollpunktide veerus **Alus** viidatakse allpool toodud lühenditele. **Iga k
 | M63 | EIM 11.12.2018 m nr 63 „Hoone energiatõhususe miinimumnõuded" | [113122018014](https://www.riigiteataja.ee/akt/113122018014?leiaKehtiv) | Energiatõhusus | 04.6 |
 | M58 | MKM 05.06.2015 m nr 58 „Hoone energiatõhususe arvutamise metoodika" | [105072023291](https://www.riigiteataja.ee/akt/105072023291?leiaKehtiv) | Energiaarvutus | 04.6 |
 | M36 | MKM 30.04.2015 m nr 36 „Nõuded energiamärgise andmisele ja energiamärgisele" | [106052015002](https://www.riigiteataja.ee/akt/106052015002?leiaKehtiv) | Energiamärgis | 04.6 |
-| SoM61 | Sotsiaalministri määrus (müra normtasemed elu- ja puhkealal, elamutes) | otsi pealkirja järgi | Tehnosüsteemide müra | 04.4 |
+| SoM | Sotsiaalministri määrus „Müra normtasemed elu- ja puhkealal, elamutes…“ | kehtiv redaktsioon vajab täpsustamist (RT näitab 2025. a redaktsiooni kehtetuna) | Tehnosüsteemide müra | 04.4 |
 | KeM71 | KeM 16.12.2016 m nr 71 (välisõhus leviva müra normtasemed) | otsi pealkirja järgi | Välisseadmete müra | 04.4 |
 | PlanS | Planeerimisseadus | otsi pealkirja järgi | § 125 lg 5 PT kehtivus | 01.2 |
 | KeeleS | Keeleseadus | otsi pealkirja järgi | Eestikeelsed tekstid | 05.3 |
@@ -80,7 +83,7 @@ Need dokumendid hoitakse projekti privaatses kaustas (nt [`projektid/`](projekti
 
 | # | Kontrolli | Alus |
 |---|---|---|
-| AL-01 | Iga riikliku akti kehtiv redaktsioon on kontrollitud Riigi Teatajast enne ülevaatust (redaktsiooni kuupäev auditilogis) | – (töövõte) |
+| AL-01 | `kontroll.py maarused` on käivitatud ja ükski koopia pole üle 30 päeva vana; redaktsioonid on projekti failis satted.csv | – (töövõte) |
 | AL-02 | Kohaliku omavalitsuse läbivaatamise korra uusim versioon on kasutusel | TLV-kord |
 | AL-03 | Seletuskirja normide loetelu sisaldab ainult kehtivaid akte õigete numbrite ja kuupäevadega | M97 § 4 lg 4 |
 | AL-04 | Kontrollijal on olemas iga standard, mille vastu ta kontrollib, sh seletuskirjas viidatud standardid; puuduva standardi punktid on `?` | – (töövõte) |

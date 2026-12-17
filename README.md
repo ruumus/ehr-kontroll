@@ -20,7 +20,7 @@ Alusta failist [00_kuidas-kasutada.md](00_kuidas-kasutada.md).
 │   ├── PT-punkthaaval.md               iga PT punkt: kus täidetud (joonis/lk)
 │   └── uldplaneering.md
 ├── 03_koosseis-ja-vormistus/
-│   ├── m97-koosseis.md                M97 punkthaaval
+│   ├── m97-koosseis.md                M97 abimärkmed (sätted tulevad RT-st)
 │   └── vormistus.md                    tiitel, nurgatemplid, kuupäevad, allkirjad
 ├── 04_lahendus-teemade-kaupa/
 │   ├── krunt-ja-valisrajatised.md
@@ -40,19 +40,22 @@ Alusta failist [00_kuidas-kasutada.md](00_kuidas-kasutada.md).
 │   └── seletuskiri-vs-joonised.md
 ├── 07_EHR-taotlus/
 │   ├── ehitis-ja-koodid.md
-│   └── m57-tehnilised-andmed.md        M57 punkthaaval: kõik EHR tehnilised andmed
+│   └── m57-tehnilised-andmed.md        M57 abimärkmed (sätted tulevad RT-st)
 ├── 08_enne-esitamist/
 │   ├── lahtised-punktid.md
 │   └── lopukontroll.md
+├── maarused/                        kohalduvate määruste loetelu; RT koopiad (sisu gitti ei lähe)
 ├── evs/                             kontrollija enda standardid (sisu gitti ei lähe)
 ├── projektid/                       projektide privaatsed ülevaatused (sisu gitti ei lähe)
 ├── naidis/audit.csv                 auditilogi näidis
-└── tools/kontroll.py                auditilogi loomine ja kontroll
+└── tools/                           kontroll.py (auditilogi), maarused.py (RT koopiad)
 ```
 
 ## Põhimõte: iga punkt tugineb nõudele
 
 Iga kontrollpunkt viitab veerus **Alus** õigusakti sättele, standardile, kohalikule dokumendile või PT-le (viidete nimekiri: [00_allikad.md](00_allikad.md)). Punkte, mis tulevad ühe projekti vigadest ilma õigusliku aluseta, juhendis ei ole. Kui projektis leitakse viga, mida juhend ei püüdnud, ei lisata selle vea kohta eraldi punkti, vaid kontrollitakse läbi määrus, millest nõue tuleb, ja lisatakse puuduvad sätted punkthaaval.
+
+**Määruste iga säte on kontrollpunkt.** Tööriist laadib kohalduvate määruste kehtiva teksti Riigi Teatajast ja lisab auditisse rea iga sätte kohta, nii et ükski säte ei jää kontrollimata. Kohalik koopia uuendatakse, kui see on üle 30 päeva vana. Kui säte muutub, avatakse see punkt auditis uuesti.
 
 Standardeid repos ei ole. Kontrollija peab ise omama standardeid, mille vastu ta kontrollib (kaust [`evs/`](evs/README.md)).
 

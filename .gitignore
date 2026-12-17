@@ -3,3 +3,7 @@ evs/*
 !evs/README.md
 projektid/*
 !projektid/README.md
+maarused/*
+!maarused/README.md
+!maarused/loetelu.csv
+__pycache__/
