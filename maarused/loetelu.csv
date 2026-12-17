@@ -1,14 +1,14 @@
 lyhend;rt_id;pealkiri;ulatus;markus
-EhS;105032015001;Ehitusseadustik;7-25,35-46,62-78;Kaasatud: põhimõtted ja põhinõuded, ehitusteatis ja -luba, energiatõhusus, kaitsevööndid. Välja jäetud: menetlus ametiasutusele, PT andmise menetlus (PT sisu kontrollitakse 02.1), eriehitised, järelevalve. Lisa 1 on eraldi tabel, vt 01.1
+EhS;105032015001;Ehitusseadustik;1-46,58-78;Kaasatud: üldsätted ja mõisted, põhimõtted ja põhinõuded, PT, ehitusteatis ja -luba, ehitisregister, energiatõhusus, kaitsevööndid. Välja jäetud: kasutusteatis ja -luba (§ 47–57), eriehitised (§ 79–129), järelevalve ja vastutus (§ 130–142). Lisa 1 on eraldi tabel, vt 01.1
 M97;118072015007;Nõuded ehitusprojektile;;Kõik sätted
 M57;110062015008;Ehitise tehniliste andmete loetelu ja arvestamise alused;;Kõik sätted
 M51;105062015001;Ehitise kasutamise otstarvete loetelu;;Koodid on määruse lisas
 M67;126062015010;Teatiste, ehitus- ja kasutusloa ja nende taotluste vorminõuded ning teatiste ja taotluste esitamise kord;;Kõik sätted
-M69;126062015013;Ehitisregistri põhimäärus;6-7,10,14-29;Kaasatud: ehitise, asukoha ja isikute andmed, kood, tehnilised andmed ja liigid. Välja jäetud: registri pidamine
-M34;119042016003;Topo-geodeetilisele uuringule ja teostusmõõdistamisele esitatavad nõuded;3-4,9,13-31;Kaasatud: geoaluse mõõtkava, vormistus, digitaalne joonis, leppemärgid ja kujutamine. Välja jäetud: mõõdistusvõrgu täpsus (geodeedi vastutus) ja teostusmõõdistamine. Leppemärgid on lisas 1
+M69;126062015013;Ehitisregistri põhimäärus;5-29,31-35;Kaasatud: registri andmed (ehitis, asukoht, ehitamine, isikud, taotlused, energiamärgis, kood, tehnilised andmed ja liigid), alusdokumendid, andmete esitamine ja õigsus. Välja jäetud: registri pidamine ja juurdepääs (§ 1–4, 30, 36–44)
+M34;119042016003;Topo-geodeetilisele uuringule ja teostusmõõdistamisele esitatavad nõuded;1-31;Kaasatud: kõik geodeetilise alusplaani (uuringu) nõuded. Välja jäetud: teostusmõõdistamine (§ 32–65). Leppemärgid on lisas 1
 M85;103072015034;Eluruumile esitatavad nõuded;;Kõik sätted
-SM17;104042017014;Ehitisele esitatavad tuleohutusnõuded;3-55;Kõik sisulised sätted; mittekohalduvad märgi „–"
-M63;113122018014;Hoone energiatõhususe miinimumnõuded;3-19;Kõik sisulised sätted
-M58;105072023291;Hoone energiatõhususe arvutamise metoodika;3,8-10,30;Kaasatud: energiaarvutus, ahi ja kamin, õhuleke, tulemuste esitamine. Ülejäänud on arvutusmetoodika, mida kontrollib energiaarvutuse koostaja. Laienda ulatust, kui kontrollid ka energiaarvutust
-M36;106052015002;Nõuded energiamärgise andmisele ja energiamärgisele;3-8,12;Kaasatud: uue hoone energiamärgis, soojusvarustus ja -allikad, köetav pind. Välja jäetud: olemasoleva hoone märgis
-KeM71;127052020002;Välisõhus leviva müra normtasemed ja mürataseme mõõtmise, määramise ja hindamise meetodid;6-7;Normtasemed ja hindamine (välisseadmed). Välja jäetud: mõõtmise meetodid
+SM17;104042017014;Ehitisele esitatavad tuleohutusnõuded;1-55;"Kõik sätted peale jõustumise; mittekohalduvad märgi „–"""
+M63;113122018014;Hoone energiatõhususe miinimumnõuded;1-19;Kõik sätted peale rakendus- ja jõustumissätete
+M58;105072023291;Hoone energiatõhususe arvutamise metoodika;1-9,29-30;Kaasatud: terminid, energiaarvutuse põhimõtted ja lähteandmed (kliima, sisekliima, kasutusajad, soe vesi, ahi ja kamin, õhuleke), tarkvara, tulemuste esitamine. Välja jäetud: arvutusvalemid (§ 10–28), mida kontrollib energiaarvutuse koostaja. Laienda, kui kontrollid ka energiaarvutust
+M36;106052015002;Nõuded energiamärgise andmisele ja energiamärgisele;;Kõik sätted
+KeM71;127052020002;Välisõhus leviva müra normtasemed ja mürataseme mõõtmise, määramise ja hindamise meetodid;1-7;Kaasatud: kohaldamisala, terminid, normtasemed, hindamine. Välja jäetud: mõõtmise seadmed ja meetodid (§ 8–12)

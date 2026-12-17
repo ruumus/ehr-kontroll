@@ -17,7 +17,7 @@ Kontrollpunktide veerus **Alus** viidatakse allpool toodud lühenditele. **Iga k
 
 ## 1. Riiklikud õigusaktid
 
-Auditis sätete kaupa (loetelu.csv): EhS (osaliselt), M97, M57, M51, M67, M69 (osaliselt), M34 (osaliselt), M85, SM17, M63, M58 (osaliselt), M36 (osaliselt), KeM71 (osaliselt). Ulatus ja põhjendus on loetelus.
+Auditis sätete kaupa (loetelu.csv): kõik 13 akti. Täielikult M97, M57, M51, M67, M85, M36; ülejäänutel on ulatus kitsendatud ainult sätetele, mis ei puuduta ehitusprojekti (kasutusluba, eriehitised, järelevalve, registri pidamine, teostusmõõdistamine, mõõtmismeetodid, arvutusvalemid). Iga akti ulatus ja põhjendus on loetelus.
 
 | Lühend | Akt | Riigi Teataja | Mida sealt kontrollida | Kus juhendis |
 |---|---|---|---|---|
