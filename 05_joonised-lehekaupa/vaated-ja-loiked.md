@@ -1,28 +1,25 @@
 # 05.3 Vaated ja lõiked
 
+M97 § 16 lg 2 nõuab arhitektuuriosa joonistena muu hulgas vaateid ja lõikeid. Kõrgusnõuded tulevad PT-st ja EhS § 13-st (hoone kõrguse ja mahu piiramine).
+
 ## Vaated
 
-| # | Kontrolli | Alus | Tüüpviga |
-|---|---|---|---|
-| VA-01 | **Kõrgusmärgid igal vaatel**: maapind, ±0,00, sokkel, räästas, hari, korsten, parapet (suhteline ja soovitavalt absoluutne) | PT p 3.6–3.7 | Vaadetel polnud ühtki kõrgust `[TV-03]` |
-| VA-02 | Hoone suurim kõrgus ≤ PT lubatud | PT p 3.6 | |
-| VA-03 | Sokli kõrgus planeeritud maapinnast PT vahemikus **igal vaatel** | PT p 3.7 | Sokkel osaliselt PT vahemikust väljas `[TV-18]` |
-| VA-04 | Sokkel eraldi viidatud ja nähtav | | |
-| VA-05 | Materjalid ja toonid koodiga (RAL/NCS), viited eesti keeles | PT p 3.11 | Reviti materjalinimi viites |
-| VA-06 | Vihmaveetorud | | Ainult rennid |
-| VA-07 | Numbrimärk ja välisvalgustus õiges kohas | PT p 3.17–3.18 | |
-| VA-08 | Planeeritud maapind (mitte mudeli horisontaaljoon) | | |
-| VA-09 | Teljed ja ilmakaare nimi vaate pealkirjas | | |
-
-**Reviti mall:** loo vaate mall (View Template), kus tasandi märgendid (Level heads) ja Spot Elevation harjale, räästale ja korstnale on vaikimisi sees. Hea eeskuju: igal vaatel on näiteks −0,40 (maapind) / ±0,00 / +2,70 (räästas) / +5,02 (hari) / +5,76 (korsten).
+| # | Kontrolli | Alus |
+|---|---|---|
+| VA-01 | **Kõrgusmärgid igal vaatel**: maapind, ±0,00, sokkel, räästas, hari, korsten, parapet | PT (kõrgus, sokkel); EhS § 13; M97 § 16 lg 2 |
+| VA-02 | Hoone suurim kõrgus ≤ PT lubatud; korstent hoone kõrgusse ei arvestata | PT; M57 § 30 lg 4 |
+| VA-03 | Sokli kõrgus planeeritud maapinnast PT vahemikus **igal vaatel** | PT |
+| VA-05 | Materjalid ja toonid koodiga (RAL/NCS), viited eesti keeles | PT; M97 § 16 lg 1 p 5; KeeleS § 15 |
+| VA-07 | Numbrimärk ja välisvalgustus | PT |
+| VA-08 | Planeeritud maapind on näidatud, et sokli ja hoone kõrgust saaks mõõta | PT; M97 § 15 lg 1 |
+| VA-09 | Vaate nimi (ilmakaar või teljed) | EVS 932 |
 
 ## Lõiked
 
-| # | Kontrolli | Tüüpviga |
+| # | Kontrolli | Alus |
 |---|---|---|
-| LO-01 | Kõrgusmärgid: vundamendi alapind, maapind, ±0,00, lagi, räästas, hari, korsten | |
-| LO-02 | Konstruktsioonikihid paksustega = seletuskiri | 2×12,5 vs 2×25 mm |
-| LO-03 | Ruumide kõrgused | |
-| LO-04 | Tasandite nimed õiged („Lagi +2,90", mitte „Katuseplaan +2,90") | |
-| LO-05 | Olemasolevad konstruktsioonid märgitud („ol. olev") | |
-| LO-06 | Kelder ja trepp: ohutus nähtav (käsipuu, luuk) | `[TV-02]` |
+| LO-01 | Kõrgusmärgid: vundamendi alapind, maapind, ±0,00, lagi, räästas, hari | M97 § 16 lg 2; M57 § 30 |
+| LO-02 | Konstruktsioonikihid paksustega = seletuskiri | M97 § 2 lg 1, § 17 lg 2 |
+| LO-03 | Ruumide kõrgused | M85; M57 § 29 |
+| LO-05 | Säilitatavad olemasolevad konstruktsioonid eristatud uutest | M97 § 14 lg 3, § 2 lg 1 |
+| LO-06 | Trepi ja põrandaava ohutus nähtav | vt KU-01, KU-02 |

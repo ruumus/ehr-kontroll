@@ -1,16 +1,16 @@
 # 05.2 Plaanid (vundament, korrused, katus)
 
-| # | Kontrolli | Tüüpviga |
+| # | Kontrolli | Alus |
 |---|---|---|
-| PL-01 | Teljed ja telgede vahelised mõõdud, välismõõdud | |
-| PL-02 | Ruumide numbrid, nimetused, pinnad; eksplikatsioon | |
-| PL-03 | Eksplikatsiooni summa = kuvatud ridade summa (vt `06_numbrid-ja-ristkontroll/pinnad-ja-eksplikatsioon.md`) | Summa erines ridade summast 0,1 m² `[TV-08]` |
-| PL-04 | Eksplikatsioonis iga ruumi juures pinnaliik (eluruum / abiruum / üldkasutatav / tehnopind) | `[TV-06]` |
-| PL-05 | ±0,00 ja põranda kõrgused | |
-| PL-06 | Trepid: suund, astmete arv, **käsipuu**; põrandaavad: **luuk või piire** | Keldritrepi ava `[TV-02]` |
-| PL-07 | Avatäited (aknad, uksed) ja nende avanemissuund | |
-| PL-08 | Lõigete asukohad ja viited | |
-| PL-09 | Tehnoseadmed (soojuspump, vent-seade, kollektor, kamin/korsten) | |
-| PL-10 | Katuseplaan: kalded, rennid, **vihmaveetorud ja lehtrid**, korsten, tuulutus | Vihmaveetorud puudusid |
-| PL-11 | Olemasolevad konstruktsioonid eristatud uutest | |
-| PL-12 | Mõõtkava konkreetne, mitte „As indicated" | |
+| PL-01 | Teljed, telgede vahelised mõõdud, välismõõdud | M97 § 16 lg 2; EVS 932 |
+| PL-02 | Ruumide numbrid, nimetused, pinnad; eksplikatsioon | M97 § 16 lg 2; M57 § 22–28 |
+| PL-03 | Eksplikatsiooni summa = ridade summa | M97 § 2 lg 1; vt [06.1](../06_numbrid-ja-ristkontroll/pinnad-ja-eksplikatsioon.md) |
+| PL-04 | Iga ruumi pinnaliik (eluruum / üldkasutatav / tehnopind / abipind) | M57 § 24–27 |
+| PL-05 | ±0,00 ja põranda kõrgused | M97 § 15 lg 2 |
+| PL-06 | Trepid ja põrandaavad: ohutuslahendus | vt KU-01, KU-02 |
+| PL-07 | Avatäited ja nende avanemissuund | M97 § 16 lg 2; SM17 (evakuatsioon) |
+| PL-08 | Lõigete asukohad ja viited | EVS 932 |
+| PL-09 | Tehnoseadmed ja soojusallikad (vt M57-12) | M97 § 18 lg 2; M57 § 12 |
+| PL-10 | Katuseplaan: kalded, korsten, katusele pääs | M97 § 16 lg 2, § 22 lg 1 p 12; M57 § 6 lg 5 |
+| PL-11 | Säilitatavad olemasolevad konstruktsioonid eristatud uutest | M97 § 14 lg 3, § 2 lg 1 |
+| PL-12 | Mõõtkava on lehel konkreetne arv | M97 § 2 lg 1 (üheselt mõistetav); EVS 932 |

@@ -1,10 +1,10 @@
 kuupaev;ulevaataja;projekti_versioon;punkt;seis;toend;markus;allikas
-2026-01-10;Ees Perenimi;v01;PT-3.1;✓;AS-4-01, ehitusala piir kantud;;ülevaatus
-2026-01-10;Ees Perenimi;v01;AS-03;✓;AS-4-01, nurgatempli kõrval ±0,00 = 38,80;;ülevaatus
+2026-01-10;Ees Perenimi;v01;PT-3.1;✓;Asendiplaan, ehitusala piir kantud;;ülevaatus
+2026-01-10;Ees Perenimi;v01;AS-03;✓;Asendiplaan, ±0,00 absoluutkõrgus märgitud;;ülevaatus
 2026-01-10;Ees Perenimi;v01;VA-01;✗;;Vaadetel kõrgusmärgid puudu;ülevaatus
-2026-01-10;Ees Perenimi;v01;TU-03;–;;Naaberhooned kaugemal kui 8 m;ülevaatus
-2026-02-20;Tartu LV AEO;v01;KS-04;✗;;Kamin puudub EHR küttesüsteemidest;AEO-ehitisregister-8
-2026-02-20;Tartu LV AEO;v01;KU-01;✗;;Keldritrepi ava: luuk või käsipuu;AEO-arhitektuur-2
-2026-02-25;Ees Perenimi;v02;VA-01;✓;AR-6-01, AR-6-02: maapind, ±0,00, räästas, hari, korsten;;ülevaatus
-2026-02-25;Ees Perenimi;v02;KS-04;✓;EHR taotlus, hooneosa 1: lisatud „ahi, kamin, pliit";;AEO-ehitisregister-8
-2026-02-25;Ees Perenimi;v02;KU-01;✓;AR-5-03 ja seletuskiri p 5.8: põrandaluuk + käsipuu;;AEO-arhitektuur-2
+2026-01-10;Ees Perenimi;v01;TU-03;–;;Tuleohutuskuja nõue täidetud kaugusega, vt AS-05;ülevaatus
+2026-02-20;Linn;v01;M57-12.1;✗;;Soojusallikas puudub EHR tehnilistest andmetest;LV-ehitisregister-1
+2026-02-20;Linn;v01;KU-01;✗;;Põrandaava ohutuslahendus puudub;LV-arhitektuur-1
+2026-02-25;Ees Perenimi;v02;VA-01;✓;Vaated: maapind, ±0,00, räästas, hari;;ülevaatus
+2026-02-25;Ees Perenimi;v02;M57-12.1;✓;EHR eelvaade: soojusallikas lisatud;;LV-ehitisregister-1
+2026-02-25;Ees Perenimi;v02;KU-01;✓;Plaan ja seletuskiri: luuk ja käsipuu;;LV-arhitektuur-1

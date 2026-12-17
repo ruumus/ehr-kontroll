@@ -1,32 +1,21 @@
 # 04.4 Tehnosüsteemid
 
-## Põhimõte
+**Põhimõte:** tehnilised andmed iseloomustavad ehitist ja sinna paigaldatud seadmeid, mitte kasutaja kavatsust. Seade, mis suudab soojust toota, on soojusallikas (M57 § 12).
 
-Kirjelda **mida seade suudab**, mitte milleks kasutaja seda plaanib kasutada. EHR tehnilised andmed iseloomustavad ehitist, mitte kasutaja käitumist (Kliimaministeeriumi selgitus). `[TV-07]`
-
-## Kontroll
-
-| # | Kontrolli | Kust | Tüüpviga |
+| # | Kontrolli | Kust | Alus |
 |---|---|---|---|
-| TS-01 | **Kõik soojusallikad** on loetletud ühes kohas (põhiküte, lisaküte, järelküte, kamin/ahi, elektriboiler, õhk-õhk soojuspumbad) | Seletuskiri küte + energiaarvutus | Kamin ja vent järelküte olid tekstis, aga EHR-is mitte `[TV-10]` `[TV-11]` |
-| TS-02 | Õhk-õhk soojuspump: kas seadmel on küttevõimekus? Kui jah, siis on see ka küttesüsteem | Seletuskiri jahutus | Kirjeldati ainult jahutusena `[TV-07]` |
-| TS-03 | Ventilatsiooniseadme järelküte: elektriline või vesi? Elektriline = elektriotseküte | Seletuskiri vent + energiaarvutus | Järelküte oli energiaarvutuses, aga EHR-i ei kantud `[TV-10]` |
-| TS-04 | Seadmete võimsused ja õhuhulgad | Seletuskiri | |
-| TS-05 | Veevarustus: liitumine, sügavus, veemõõdusõlme asukoht ja külmumiskaitse | Seletuskiri, asendiplaan | |
-| TS-06 | Kanalisatsioon: liitumine, toru, isevoolsus | Seletuskiri, asendiplaan | |
-| TS-07 | Sademevesi: vt `krunt-ja-valisrajatised.md` KR-03…05 | | `[TV-15]` `[TV-16]` |
-| TS-08 | Elekter: liitumisvõimsus, kaabli trass, tootmisliitumine (PV) | Seletuskiri, asendiplaan | |
-| TS-09 | Side | Seletuskiri, asendiplaan | |
-| TS-10 | Trassid asendiplaanil, mitte ainult „täpsustatakse põhiprojektis" | Asendiplaan | `[TV-14]` |
-| TS-11 | Tehnilised tingimused taotletud / olemas | Lisad | |
-| TS-12 | Välisosade müra naabri suunas | Seletuskiri | |
+| TS-01 | Kõik soojusallikad on seletuskirjas loetletud | Seletuskiri, energiaarvutus | M97 § 18 lg 1 p 5; M57 § 12 |
+| TS-02 | Õhk-õhk soojuspumba küttevõimekus on kirjas (kui on, on see soojusallikas) | Seletuskiri | M57 § 12 lg 1 p 2, § 12¹ |
+| TS-03 | Ventilatsiooniseadme järelkütte liik (elektriline = elektriotseküte) | Seletuskiri, energiaarvutus | M57 § 12 lg 1 p 5 |
+| TS-04 | Põhiseadmete toimimise põhimõtted, võimsused ja paiknemine | Seletuskiri | M97 § 18 lg 1 p 6 |
+| TS-05 | Veevarustus: liitumispunkt, vooluhulgad, veemõõdusõlme paiknemine | Seletuskiri | M97 § 20 lg 1 p 4, 5, 7 |
+| TS-06 | Kanalisatsioon: liitumispunkt, eesvool | Seletuskiri | M97 § 20 lg 1 p 4, 8 |
+| TS-07 | Sademevesi | | vt KR-03…05 |
+| TS-08 | Elekter: liitumispunkt, sh tootmisliitumine | Seletuskiri | M97 § 21 lg 1 p 4 |
+| TS-09 | Side: liitumispunkt | Seletuskiri | M97 § 21 lg 1 p 4 |
+| TS-10 | Tehnovõrkude asukohad asendiplaanil | Asendiplaan | M97 § 18–21 lg 2 |
+| TS-11 | Võrguvaldajate tehnilised tingimused lisatud | Lisad | M97 § 18–21 lg 3 |
+| TS-12 | Välisseadmete müra | Seletuskiri | KeM71; SoM61 |
+| TS-13 | Tehnosüsteemid on omavahel kooskõlastatud ja hooldatavad | Asendiplaan, plaanid | M97 § 11 lg 2 |
 
-## Küttesüsteemide koondtabel EHR jaoks
-
-| Seade | Liik | Kus kirjas (seletuskiri / energiaarvutus) | EHR küttesüsteemi valik | Hooneosad |
-|---|---|---|---|---|
-| Õhk-vesi soojuspump | põhiküte | | | |
-| Õhk-õhk soojuspump | (küte + jahutus?) | | „õhk-õhk soojuspump" | |
-| Ventilatsiooni elektriline järelküte | lisaküte | | „elektriotseküte" | |
-| Kamin / ahi / pliit | lisaküte | | „ahi, kamin, pliit" | |
-| Elektriline põrandaküte / radiaator | | | „elektriotseküte" | |
+Soojusallikate koondtabel EHR jaoks: vt [07.2 M57-12](../07_EHR-taotlus/m57-tehnilised-andmed.md).

@@ -1,13 +1,15 @@
 # 04.5 Tuleohutus
 
-| # | Kontrolli | Alus | Tüüpviga |
-|---|---|---|---|
-| TU-01 | Kasutusviis (I) ja tuleohutusklass (TP1/TP2/TP3) | SM17 | |
-| TU-02 | Tulepüsivus, eripõlemiskoormus | M97 § 22 | |
-| TU-03 | Kaugus naaberhoonetest (≥ 8 m või tuletõkkesein) | SM17 | |
-| TU-04 | Tuletõkkekonstruktsioonid (nt tehnoruum, kamina ümbrus) | SM17 | |
-| TU-05 | Küttesüsteemid ja korsten (EVS 812-3), kamina ohutuskaugused | EVS 812-3 | |
-| TU-06 | Suitsu- ja vingugaasiandurid | SM17 | |
-| TU-07 | Evakuatsioon ja pääs keldrisse | M97 § 22 | |
-| TU-08 | Tuletõrje veevõtukoht ja kaugus (EVS 812-6) situatsiooniskeemil | M97 § 22 lg 1 p 8 | `[TV-21]` |
-| TU-09 | Fassaadimaterjali tuletundlikkusklass (nt puitlaudis B-s1,d0 immutatult, kui nõutud) | SM17 | |
+M97 § 22 sätted on punkthaaval failis [03.1](../03_koosseis-ja-vormistus/m97-koosseis.md). Siin on sisulised nõuded SM17 ja standardite järgi. **Standardite punktide kontrollimiseks peab kontrollijal olema standard.**
+
+| # | Kontrolli | Alus |
+|---|---|---|
+| TU-01 | Kasutusviis ja tuleohutusklass | SM17 |
+| TU-02 | Tulepüsivus ja eripõlemiskoormus | SM17; M97 § 22 lg 1 p 3 |
+| TU-03 | Tuleohutuskuja naaberhoonetest | SM17 |
+| TU-04 | Tuletõkkekonstruktsioonid | SM17 |
+| TU-05 | Küttesüsteemid ja korsten | EVS 812-3 |
+| TU-06 | Suitsu- ja vingugaasiandurid | SM17 |
+| TU-07 | Pääsud keldrisse, pööningule, katusele | M97 § 22 lg 1 p 12 |
+| TU-08 | Tuletõrje veevõtukoht ja kaugus situatsiooniskeemil | M97 § 22 lg 1 p 8; EVS 812-6 |
+| TU-09 | Välisseina ja katusekatte tuletundlikkusklass | SM17 |

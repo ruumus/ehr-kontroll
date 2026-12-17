@@ -4,9 +4,10 @@
 
 1. **Mine järjekorras 01 → 08.** Iga kaust eeldab, et eelmine on läbitud.
 2. **Iga rida lõpeb tõendiga.** „OK" ei ole tõend. Tõend on joonise number ja koht või seletuskirja punkt ja lehekülg, kus nõue on täidetud. Kui tõendit ei leia, on rida puudulik.
-3. **„Täpsustatakse põhiprojektis" ei ole vastus**, kui PT, üldplaneering või linn nõuab seda asja ehitusloa staadiumis. Kontrolli seda iga kord, kui selline lause seletuskirjas esineb. `[TV-16]`
-4. **Kirjelda ehitist, mitte kasutaja kavatsust.** Kui seade suudab kütta, on see küttesüsteem, isegi kui seda plaanitakse kasutada jahutuseks. `[TV-07]`
-5. **Ära jäta teadaolevat puudust lahtiseks.** Kui varasem kontroll leidis puuduse, peab see enne esitamist olema parandatud või kirjalikult põhjendatud (fail `08_enne-esitamist/lahtised-punktid.md`). `[TV-14]`
+3. **„Täpsustatakse põhiprojektis" ei ole vastus**, kui PT, üldplaneering või linn nõuab seda asja ehitusloa staadiumis. Kontrolli seda iga kord, kui selline lause seletuskirjas esineb.
+4. **Kirjelda ehitist, mitte kasutaja kavatsust.** Kui seade suudab kütta, on see küttesüsteem, isegi kui seda plaanitakse kasutada jahutuseks.
+5. **Iga punkt tugineb nõudele.** Veerus „Alus" on õigusakti säte, standard, kohalik dokument või PT. Kontrollija ei lisa nõudeid, mida ükski allikas ei sea. Standardi vastu kontrollib ainult see, kellel standard on olemas (vt [00_allikad.md](00_allikad.md), AL-04).
+6. **Ära jäta teadaolevat puudust lahtiseks.** Kui varasem kontroll leidis puuduse, peab see enne esitamist olema parandatud või kirjalikult põhjendatud (fail `08_enne-esitamist/lahtised-punktid.md`).
 
 ## Kuidas tagada, et ükski punkt ei jää kontrollimata
 
@@ -24,7 +25,7 @@ Iga projekti kohta peetakse logi projekti enda kaustas, nt `<projekti_kaust>/yle
 |---|---|
 | kuupaev | Kontrolli kuupäev (AAAA-KK-PP) |
 | ulevaataja | Kes kontrollis (nimi või „Tartu LV AEO") |
-| projekti_versioon | Mis versiooni kontrolliti (nt „v01 (EHR 25.11.2026)", „v02") |
+| projekti_versioon | Mis versiooni kontrolliti (nt „v01 (EHR PP.KK.AAAA)", „v02") |
 | punkt | Juhendi kontrollpunkti tunnus |
 | seis | `✓` täidetud · `✗` puudub · `–` ei kohaldu · `?` vajab otsust · tühi = kontrollimata |
 | toend | Kus täidetud: joonis + koht või seletuskirja punkt + lk (kohustuslik `✓` korral) |
@@ -34,7 +35,7 @@ Iga projekti kohta peetakse logi projekti enda kaustas, nt `<projekti_kaust>/yle
 **Reeglid:**
 
 - **Ridu ei muudeta ega kustutata.** Uus seis on uus rida. Punkti kehtiv seis on tema viimane täidetud rida. Nii jääb alles ajalugu: millal punkt ebaõnnestus, kes selle leidis ja millal ning millise tõendiga see suleti.
-- **Logi on versioonihalduses (git).** Iga ülevaatusring ja iga parandus on eraldi commit (nt „<töö nr> v02: suletud AEO-arhitektuur-1"). Git näitab, kes ja millal rea lisas, ning kinnitab, et vanu ridu pole muudetud (`git log -p ylevaatus/audit.csv`).
+- **Logi on versioonihalduses (git), projekti enda privaatses repos, mitte selles juhendi repos.** Iga ülevaatusring ja iga parandus on eraldi commit (nt „<töö nr> v02: suletud AEO-arhitektuur-1"). Git näitab, kes ja millal rea lisas, ning kinnitab, et vanu ridu pole muudetud (`git log -p ylevaatus/audit.csv`).
 - **Linna märkused kantakse logisse kohe** seisuga `✗` ja allikaga `AEO-<nimi>-<nr>`, iga märkus kõigi seotud punktide juurde. Kordusesitamisel peab iga selline punkt saama uue rea seisuga `✓` ja tõendiga.
 - **Hilisem kontrollija** käivitab `python tools/kontroll.py seis <projekti_kaust>/ylevaatus`. Väljund näitab eraldi „Varem ebaõnnestunud ja nüüd suletud" punkte koos tõenditega, nii et saab veenduda, et iga varasem viga on parandatud.
 
@@ -46,8 +47,8 @@ Näide: [`naidis/audit.csv`](naidis/audit.csv) näitab, kuidas linna märkused l
 2. Käi kaustad 01 → 08 järjest läbi. Täida iga rea veerud `seis`, `toend`, `markus` (Excelis või tekstiredaktoris; ära muuda vanu ridu).
 3. Vaata lahtised punktid: `python tools/kontroll.py ava <projekti_kaust>/ylevaatus`
 4. Paranda projekt, lisa parandatud punktidele uus rida seisuga `✓` ja tõendiga.
-5. Commit ja push.
-6. Pärast linna tagasisidet: lisa märkused logisse `✗` ridadena, kui viga on uut tüüpi, lisa see faili `99_tuupvead/tuupvead.md` (ilma objekti andmeteta) ja vajadusel uus kontrollpunkt juhendisse.
+5. Salvesta logi projekti kausta (kui projekti kaust on eraldi privaatne git-repo, commit seal).
+6. Pärast linna tagasisidet: lisa märkused logisse `✗` ridadena. Kui märkust ei katnud ükski juhendi punkt, leia säte, millele linn tugines, ja kontrolli kogu see akt punkthaaval juhendi vastu üle. Lisa juhendisse puuduvad sätted (ilma objekti andmeteta), mitte ühe vea kirjeldust.
 
 ## Tabelite veerud
 
@@ -56,8 +57,7 @@ Näide: [`naidis/audit.csv`](naidis/audit.csv) näitab, kuidas linna märkused l
 | # | Punkti tunnus kausta sees (nt `AS-03`) |
 | Kontrolli | Mida täpselt vaadata |
 | Kust | Joonis, seletuskirja peatükk, EHR vaade või väline allikas |
-| Alus | Õigusakt või PT punkt (kui on) |
-| Tüüpviga | Mis tavaliselt valesti läheb, viide tüüpveale `[TV-xx]` |
+| Alus | Õigusakti säte, standard, kohalik dokument või PT punkt (kohustuslik) |
 
 ## Lühendid
 
@@ -72,5 +72,8 @@ Näide: [`naidis/audit.csv`](naidis/audit.csv) näitab, kuidas linna märkused l
 | M34 | MKM 14.04.2016 määrus nr 34 „Topo-geodeetilisele uuringule ja teostusmõõdistamisele esitatavad nõuded" |
 | SM17 | Siseministri 30.03.2017 määrus nr 17 (tuleohutus) |
 | PT | Projekteerimistingimused |
+| TLV-kord | Tartu LV ehitusprojektide läbivaatamise kord |
 | ÜP | Üldplaneering |
+
+Täielik nimekiri koos Riigi Teataja linkidega: [00_allikad.md](00_allikad.md).
 | AEO | Tartu LV arhitektuuri ja ehituse osakond |

@@ -18,7 +18,7 @@ from datetime import date
 from pathlib import Path
 
 JUUR = Path(__file__).resolve().parent.parent
-ID_RE = re.compile(r"^\|\s*((?:[A-ZÜÕÄÖ]{2}-\d{2})|(?:PT-[\d.]+))\s*\|\s*(.*?)\s*\|")
+ID_RE = re.compile(r"^\|\s*((?:[A-ZÜÕÄÖ]{2}-\d{2})|(?:PT-[\d.]+)|(?:M\d{2}-\d+(?:\.\d+)*[a-z]?))\s*\|\s*(.*?)\s*\|")
 VEERUD = ["kuupaev", "ulevaataja", "projekti_versioon", "punkt", "seis", "toend", "markus", "allikas"]
 SEISUD = {"✓", "✗", "–", "?", ""}
 

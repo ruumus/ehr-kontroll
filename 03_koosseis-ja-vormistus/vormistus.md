@@ -1,30 +1,11 @@
-# 03.2 Vormistus
+# 03.2 Vormistus väljaspool määrust nr 97
 
-**Eesmärk:** dokumendid on vormistatud M97 § 7 ja EVS 932 järgi ühtemoodi.
+M97 § 7 vormistusnõuded on failis [m97-koosseis.md](m97-koosseis.md). Siin on ainult punktid, mille alus on mujal: EVS 932, PT või ehitisregistri juhis. **EVS 932 punktide kontrollimiseks peab kontrollijal olema standard** (vt [`00_allikad.md`](../00_allikad.md)). Kui seda pole, märgi seis `?` ja märkus „standard puudub kontrollijal“.
 
-## Seletuskiri
-
-| # | Kontrolli | Alus | Tüüpviga |
-|---|---|---|---|
-| VO-01 | Tiitelleht: töö nr, nimetus, aadress, staadium, koostaja, kinnitaja, kuupäev | § 7 lg 1 | |
-| VO-02 | Koostaja ja kontrollija/kinnitaja: MTR number (ettevõtja), vastutav isik ja kvalifikatsioon; omanik-projekteerija korral selgelt kirjas, kes kontrollis | § 7 lg 1 p 4, lg 10; PT p 5.2 | |
-| VO-03 | Igal lehel päis/jalus: dokumendi tunnus, töö nr, staadium, lk / kokku | § 7 lg 2 | |
-| VO-04 | Versioon, kui sama staadiumi sees on muudatusi | § 7 lg 1 p 9 | |
-| VO-05 | Sisukord uuendatud (Wordis F9 → Update entire table) enne PDF-i | § 7 lg 6 | Kustutatud peatükid jäid sisukorda |
-| VO-06 | Päise ja tiitli nimetus ühesugune | § 2 lg 1 | |
-| VO-07 | Jooniste loetelu tähised, nimetused ja mõõtkavad = joonise templid | | |
-| VO-08 | Lisad loetletud ja EHR-is eraldi failidena | | |
-
-## Joonised (nurgatempel)
-
-| # | Kontrolli | Tüüpviga |
+| # | Kontrolli | Alus |
 |---|---|---|
-| VO-11 | Kuupäev kõigil lehtedel sama ja vormingus pp.kk.aaaa | Reviti USA vorming (kk/pp/aa) |
-| VO-12 | Mõõtkava konkreetne arv, mitte „As indicated" | AR-5-01 „As indicated" |
-| VO-13 | Väli „Kontrollis" täidetud (pädev spetsialist) või tühi; mitte Reviti vaikeväärtus „Checker" | `[TV-20]` |
-| VO-14 | Objekti nimetus kõigil lehtedel = seletuskirja nimetus | Templis teine nimetus kui seletuskirjas |
-| VO-15 | Joonise number EVS 932 järgi (AS-4-xx, AR-5-xx, AR-6-xx) | |
-| VO-16 | Failinimi = templi tähis (nt `<töö nr>_EP_AR-5-01_v01_vundamendi-plaan.pdf`) | |
-| VO-17 | Viidetes pole Reviti materjalinimesid ega ingliskeelseid sõnu | „EST. Betoon. Armeeritud. Kohtvalu" |
-| VO-18 | Õigekiri viidetes (Ctrl+F levinud vigadele) | „Verikaalne", „Roovtus", „väliosad", „pinc" |
-| VO-19 | Digiallkiri kõigil failidel | |
+| VO-12 | Joonisel on konkreetne mõõtkava (et PT mõõtkavanõuet saaks kontrollida) | PT (Tartu tüüptekst p 5.4); EVS 932 |
+| VO-14 | Objekti nimetus on kõigil lehtedel sama mis seletuskirjas | M97 § 2 lg 1 |
+| VO-15 | Jooniste tähised ja liigitus vastavad EVS 932-le | EVS 932 |
+| VO-16 | Failinimi on sama mis dokumendi tähis templis | Ehitisregistri juhis (M97 § 7 lg 11) |
+| VO-20 | Seletuskirja ülesehitus ja jooniste koosseis vastavad EVS 932 eelprojekti nõuetele | EVS 932 |

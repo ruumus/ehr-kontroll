@@ -9,7 +9,7 @@ Alusta failist [00_kuidas-kasutada.md](00_kuidas-kasutada.md).
 ```
 .
 ├── 00_kuidas-kasutada.md            põhimõtted, auditilogi, töövoog
-├── 00_allikad.md                    mille vastu kontrollitakse (riik, linn, objekt)
+├── 00_allikad.md                    viidete nimekiri: määrused (RT lingid), standardid, linn, objekt
 ├── 01_menetlus/                     kas õiged dokumendid ja menetlus
 │   ├── ehitised-ja-dokumendid.md       EhS lisa 1: luba/teatis iga ehitise kohta
 │   ├── lahtedokumendid.md              PT, geoalus, EHR koodid, tehn. tingimused
@@ -20,7 +20,7 @@ Alusta failist [00_kuidas-kasutada.md](00_kuidas-kasutada.md).
 │   ├── PT-punkthaaval.md               iga PT punkt: kus täidetud (joonis/lk)
 │   └── uldplaneering.md
 ├── 03_koosseis-ja-vormistus/
-│   ├── m97-koosseis.md
+│   ├── m97-koosseis.md                M97 punkthaaval
 │   └── vormistus.md                    tiitel, nurgatemplid, kuupäevad, allkirjad
 ├── 04_lahendus-teemade-kaupa/
 │   ├── krunt-ja-valisrajatised.md
@@ -40,21 +40,23 @@ Alusta failist [00_kuidas-kasutada.md](00_kuidas-kasutada.md).
 │   └── seletuskiri-vs-joonised.md
 ├── 07_EHR-taotlus/
 │   ├── ehitis-ja-koodid.md
-│   ├── hooneosad.md
-│   ├── materjalid.md
-│   └── kuttesusteemid.md
+│   └── m57-tehnilised-andmed.md        M57 punkthaaval: kõik EHR tehnilised andmed
 ├── 08_enne-esitamist/
 │   ├── lahtised-punktid.md
 │   └── lopukontroll.md
-├── 99_tuupvead/
-│   └── tuupvead.md                     levinud vead: põhjus, õiguslik alus, juhendi punkt
+├── evs/                             kontrollija enda standardid (sisu gitti ei lähe)
+├── projektid/                       projektide privaatsed ülevaatused (sisu gitti ei lähe)
 ├── naidis/audit.csv                 auditilogi näidis
 └── tools/kontroll.py                auditilogi loomine ja kontroll
 ```
 
-## Viited tüüpvigadele
+## Põhimõte: iga punkt tugineb nõudele
 
-Ridade lõpus olev viide nagu `[TV-08]` tähendab, et punkt on juhendis seetõttu, et see viga esineb praktikas ja menetleja on selle kohta märkuse teinud. Iga tüüpvea põhjus, õiguslik alus ja seotud kontrollpunktid on failis [99_tuupvead/tuupvead.md](99_tuupvead/tuupvead.md).
+Iga kontrollpunkt viitab veerus **Alus** õigusakti sättele, standardile, kohalikule dokumendile või PT-le (viidete nimekiri: [00_allikad.md](00_allikad.md)). Punkte, mis tulevad ühe projekti vigadest ilma õigusliku aluseta, juhendis ei ole. Kui projektis leitakse viga, mida juhend ei püüdnud, ei lisata selle vea kohta eraldi punkti, vaid kontrollitakse läbi määrus, millest nõue tuleb, ja lisatakse puuduvad sätted punkthaaval.
+
+Standardeid repos ei ole. Kontrollija peab ise omama standardeid, mille vastu ta kontrollib (kaust [`evs/`](evs/README.md)).
+
+Repos ei hoita konkreetsete projektide andmeid. Ülevaatuse logi hoitakse projekti kaustas (nt [`projektid/`](projektid/README.md), mille sisu gitti ei lähe).
 
 ## Litsents ja vastutus
 

@@ -1,0 +1,5 @@
+# Kohalikud kaustad: sisu ei commitita (standardid on litsentseeritud, projektid on privaatsed)
+evs/*
+!evs/README.md
+projektid/*
+!projektid/README.md
